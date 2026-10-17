@@ -2,16 +2,18 @@
 
 Backend & AI-driven developer, self-taught, focused on scalable backend architecture, clean databases, and intelligent automation, also wanna learn full-stack and dev-ops.
 
+(this is outdated btw bec i do lots of things fast and i try my best to upd this but dont expect it to say everything abt me to date like if u want projects then check my repos thx!!)
+
 ---
 
 ## 🛠️ Featured Projects
 
 - **[CraftCV](https://github.com/assembakr00/CraftCV)** – Browser-based CV/resume builder with a clean JS-driven UI for quickly customizing and exporting professional resumes.
 - **Kinetix:Form** – Developer infrastructure micro-SaaS: a backend form-handling engine (private for now).
-- **[SpectraDrop](https://github.com/assembakr00/SpectraDrop)** – Minimalist frontend tool that extracts Pantone-style color palettes from any image, entirely client-side, zero backend, zero tracking.
 - **[Trust Me Bro](https://github.com/assembakr00/trust-me-bro)** – Brackeys Game Jam 2026.2 Entry, 2D platformer built in Godot 4 for **GUT FROGGY!!**, live on itch.io.
 - **[Tick-Tack-Tread](https://github.com/assembakr00/Tick-Tack-Tread)** – GMTK Game Jam 2026 solo entry — clock digits double as flickering platforms with **BLIP!!!**.
 - **[PixelPulse-Generator](https://github.com/assembakr00/PixelPulse-Generator)** – Responsive AI video-generator interface, vanilla HTML/CSS/JS with API integration and modular design.
+- **[Nail](https://assembakr00.github.io/Nail/)** a carzy idea taking and ai developing tool its cool and am making it in pixel art style but its hard but am proud of it coded it for 20hrs till now one of my tops!!
 
 ---
 
